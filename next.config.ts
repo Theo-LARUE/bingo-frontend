@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
   compiler: {
     styledComponents: true,
   },
-  // Permet d’utiliser les alias TypeScript comme "@/..."
+  // Permet d’utiliser les alias TypeScript avec @
   webpack(config) {
     config.resolve.alias = {
       ...(config.resolve.alias || {}),
